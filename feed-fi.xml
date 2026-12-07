@@ -6,6 +6,8 @@
 <atom:link href="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-fi.xml" rel="self" type="application/rss+xml"/>
 <language>fi</language>
 <description>Maahanmuutto Suomessa: politiikka, muuttuvat lait ja arki. Kirjoitettu tekstiversio suomeksi — ei äänijaksoa.</description>
+<itunes:image href="https://hmoda-syyrfnda.github.io/immigrants-podcast/cover-en.png"/>
+<image><url>https://hmoda-syyrfnda.github.io/immigrants-podcast/cover-en.png</url><title>Maahanmuutto Suomessa</title><link>https://hmoda-syyrfnda.github.io/immigrants-podcast/</link></image>
 <itunes:author>Pax and Alex</itunes:author>
 <itunes:summary>Maahanmuutto Suomessa: politiikka, muuttuvat lait ja arki. Kirjoitettu tekstiversio suomeksi — ei äänijaksoa.</itunes:summary>
 <itunes:owner><itunes:name>Mohammad Saad</itunes:name><itunes:email>immigrants.in-finland@europe.com</itunes:email></itunes:owner>

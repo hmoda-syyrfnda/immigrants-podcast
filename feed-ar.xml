@@ -6,6 +6,8 @@
 <atom:link href="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-ar.xml" rel="self" type="application/rss+xml"/>
 <language>ar</language>
 <description>حوار يومي عن الهجرة في فنلندا: السياسة والقوانين المتغيرة والحياة اليومية. بالعربية، مع باكس وأليكس.</description>
+<itunes:image href="https://hmoda-syyrfnda.github.io/immigrants-podcast/cover-ar.png"/>
+<image><url>https://hmoda-syyrfnda.github.io/immigrants-podcast/cover-ar.png</url><title>الهجرة في فنلندا</title><link>https://hmoda-syyrfnda.github.io/immigrants-podcast/</link></image>
 <itunes:author>Pax and Alex</itunes:author>
 <itunes:summary>حوار يومي عن الهجرة في فنلندا: السياسة والقوانين المتغيرة والحياة اليومية. بالعربية، مع باكس وأليكس.</itunes:summary>
 <itunes:owner><itunes:name>Mohammad Saad</itunes:name><itunes:email>immigrants.in-finland@europe.com</itunes:email></itunes:owner>

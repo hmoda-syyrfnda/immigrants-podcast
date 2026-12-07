@@ -1,6 +1,18 @@
-# Immigrants Podcast — Immigration in Finland
+# Immigration in Finland — Podcast website
 
-Public RSS feeds for the podcast series "Immigration in Finland" (Arabic + English audio, Finnish written text only).
+Website: https://hmoda-syyrfnda.github.io/immigrants-podcast/
+
+Daily dialogue about immigration in Finland: politics, changing laws and daily life.
+Arabic and English audio, Finnish written text only. Hosts: Pax and Alex.
+
+This repository is the podcast website. The website page is `index.html`.
+Its episode data is in `episodes.json`. New episodes are added there, in
+`index.html`, and in the RSS feeds below, newest first.
+
+## Listen
+
+- Website: https://hmoda-syyrfnda.github.io/immigrants-podcast/
+- Podcast space: https://muse.ai/s/bwdkst-lhjr-fy-fnlnd-xdz6otxp9f5tv/YwvDxvndtzs62b4C-ClBRFkntlqaH9lSvgwVAyFWUg4
 
 ## RSS feeds
 
@@ -8,8 +20,32 @@ Public RSS feeds for the podcast series "Immigration in Finland" (Arabic + Engli
 - Arabic: https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-ar.xml
 - Finnish (text only, no audio enclosure): https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-fi.xml
 
+Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
+
 ## Episodes
 
-- Episode 1 (7 Dec 2026): `episode-1-en.mp3` (English, 4:28), `episode-1-ar.mp3` (Arabic, 6:38). Finnish version is written text only.
+- Episode 1 (7 Dec 2026): `episode-1-en.mp3` (English, 4:28, 4321662 bytes),
+  `episode-1-ar.mp3` (Arabic, 6:38, 6391422 bytes). Finnish version is written
+  text only, in the website and in `feed-fi.xml`.
+- Episode 0: pilot dialogue, in the podcast space only.
 
-New daily episodes are added at the top of each feed, newest first.
+## Rhythm
+
+Daily episode about what happened yesterday. Weekly summary on Sundays.
+Monthly summary on the last day of the month.
+
+## Topics
+
+Immigration and immigrants, politics in Finland, daily life, laws towards
+immigrants and changing laws, and what is new and widely discussed about
+immigrants.
+
+## Sources
+
+Migri (Finnish Immigration Service), Parliament of Finland, Government of
+Finland, Ministry of the Interior, Yle.
+
+## Contact
+
+Email: immigrants.in-finland@europe.com
+Links: https://linkbio.co/Immigrantsfi

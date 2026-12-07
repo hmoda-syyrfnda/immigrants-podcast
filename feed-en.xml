@@ -6,6 +6,8 @@
 <atom:link href="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
 <description>Daily dialogue about immigration in Finland: politics, changing laws and daily life. In English, with Pax and Alex.</description>
+<itunes:image href="https://hmoda-syyrfnda.github.io/immigrants-podcast/cover-en.png"/>
+<image><url>https://hmoda-syyrfnda.github.io/immigrants-podcast/cover-en.png</url><title>Immigration in Finland</title><link>https://hmoda-syyrfnda.github.io/immigrants-podcast/</link></image>
 <itunes:author>Pax and Alex</itunes:author>
 <itunes:summary>Daily dialogue about immigration in Finland: politics, changing laws and daily life. In English, with Pax and Alex.</itunes:summary>
 <itunes:owner><itunes:name>Mohammad Saad</itunes:name><itunes:email>immigrants.in-finland@europe.com</itunes:email></itunes:owner>
