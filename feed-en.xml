@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Immigration in Finland</title>
+<link>https://hmoda-syyrfnda.github.io/immigrants-podcast/</link>
+<atom:link href="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
+<language>en</language>
+<description>Daily dialogue about immigration in Finland: politics, changing laws and daily life. In English, with Pax and Alex.</description>
+<itunes:author>Pax and Alex</itunes:author>
+<itunes:summary>Daily dialogue about immigration in Finland: politics, changing laws and daily life. In English, with Pax and Alex.</itunes:summary>
+<itunes:owner><itunes:name>Mohammad Saad</itunes:name><itunes:email>immigrants.in-finland@europe.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
+<itunes:type>episodic</itunes:type>
+<item>
+<title>Immigration in Finland: What Happened Yesterday? Episode 1</title>
+<description>Pax and Alex discuss immigration news in Finland on 6 December 2026: the Finns Party programme, the citizenship test, and the Border Security Act. Proposals are distinguished from law.</description>
+<pubDate>Mon, 07 Dec 2026 17:02:40 +0200</pubDate>
+<guid isPermaLink="false">e06a0e50-63e3-4996-8da1-be4badc4411c</guid>
+<enclosure url="https://hmoda-syyrfnda.github.io/immigrants-podcast/episode-1-en.mp3" length="4321662" type="audio/mpeg"/>
+<itunes:duration>268</itunes:duration>
+<itunes:episode>1</itunes:episode>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
