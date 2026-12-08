@@ -24,6 +24,10 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 2 (8 Dec 2026): `episode-2-en.mp3` (English, 4:27, 4299390 bytes),
+  `episode-2-ar.mp3` (Arabic, 5:30, 5307774 bytes). Finnish version is written
+  text only. The MP3 files are uploaded separately; the feeds and website
+  point to `episode-2-en.mp3` / `episode-2-ar.mp3`.
 - Episode 1 (7 Dec 2026): `episode-1-en.mp3` (English, 4:28, 4321662 bytes),
   `episode-1-ar.mp3` (Arabic, 6:38, 6391422 bytes). Finnish version is written
   text only, in the website and in `feed-fi.xml`.
