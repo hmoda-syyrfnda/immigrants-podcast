@@ -24,6 +24,10 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 4 (10 Dec 2026): `episode-4-en.mp3` (English, 4:32, 4384254 bytes),
+  `episode-4-ar.mp3` (Arabic, 5:42, 5507070 bytes). Finnish version is written
+  text only. The MP3 files are uploaded separately; the feeds and website
+  point to `episode-4-en.mp3` / `episode-4-ar.mp3`.
 - Episode 3 (9 Dec 2026): `episode-3-en.mp3` (English, 4:38, 4468734 bytes),
   `episode-3-ar.mp3` (Arabic, 6:16, 6039294 bytes). Finnish version is written
   text only. The MP3 files are uploaded separately; the feeds and website
