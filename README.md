@@ -24,6 +24,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 9 (15 Dec 2026): `episode-9-en.mp3` (English, 4:34, 4409060 bytes),
+  `episode-9-ar.mp3` (Arabic, 5:35, 5385188 bytes). Finnish version is written
+  text only. The MP3 files are uploaded separately.
 - Episode 8 (14 Dec 2026): `episode-8-en.mp3` (English, 5:38, 5432574 bytes),
   `episode-8-ar.mp3` (Arabic, 6:50, 6580734 bytes). Finnish version is written
   text only. The MP3 files are uploaded separately.
