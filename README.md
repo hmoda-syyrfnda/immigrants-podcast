@@ -24,6 +24,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 15 (21 Dec 2026): `episode-15-en.mp3` (English, 5:02, 4853348 bytes),
+  `episode-15-ar.mp3` (Arabic, 5:31, 5325668 bytes). Finnish version is written
+  text only.
 - Weekly summary (20 Dec 2026): `weekly-2026-12-20-en.mp3` (English, 5:33, 5359460 bytes),
   `weekly-2026-12-20-ar.mp3` (Arabic, 7:45, 7474148 bytes). Finnish version is written
   text only.
