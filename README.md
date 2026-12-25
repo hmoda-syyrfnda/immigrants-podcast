@@ -24,6 +24,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 19 (25 Dec 2026): `episode-19-en.mp3` (English, 5:13, 5033060 bytes),
+  `episode-19-ar.mp3` (Arabic, 5:47, 5583332 bytes). Finnish version is written
+  text only.
 - Episode 18 (24 Dec 2026): `episode-18-en.mp3` (English, 5:24, 5216228 bytes),
   `episode-18-ar.mp3` (Arabic, 5:57, 5735012 bytes). Finnish version is written
   text only.
