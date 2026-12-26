@@ -1,348 +1,44 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Immigration in Finland — Podcast</title>
-<style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.6;color:#111}
-header{border-bottom:2px solid #111;padding-bottom:12px;margin-bottom:20px}
-h1{margin:0 0 8px;font-size:28px} h2{margin-top:28px} h3{margin-top:20px}
-.lang{margin:12px 0} .lang button{margin-right:8px;padding:8px 14px;cursor:pointer}
-audio{width:100%;margin:8px 0} .card{border:1px solid #ccc;border-radius:10px;padding:16px;margin:14px 0}
-.note{background:#f5f5f5;padding:12px;border-radius:8px} a{color:#0b5fff}
-[lang="ar"]{direction:rtl;text-align:right}
-</style></head>
-<body>
-<header>
-<h1>Immigration in Finland — Podcast</h1>
-<p><img src="cover-en.png" alt="Immigration in Finland podcast cover" style="max-width:320px;width:100%;border-radius:10px"></p>
-<p>Daily dialogue about immigration in Finland: politics, changing laws and daily life. Arabic and English audio, Finnish written text only.</p>
-<p>بودكاست يومي عن الهجرة في فنلندا: السياسة، القوانين المتغيرة، والحياة اليومية. صوت بالعربية والإنجليزية، ونص مكتوب بالفنلندية فقط.</p>
-<p>Päivittäinen dialogi maahanmuutosta Suomessa: politiikka, muuttuvat lait ja arki. Ääni arabiaksi ja englanniksi, suomeksi vain kirjoitettu teksti.</p>
-<div class="lang">
-<button onclick="setLang('en')">English</button>
-<button onclick="setLang('ar')">العربية</button>
-<button onclick="setLang('fi')">Suomi</button>
-</div>
-</header>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Immigration in Finland — Podcast</title><meta name="description" content="Daily podcast about immigration in Finland. Arabic and English audio, Finnish written text only. Hosts Pax and Alex.">
+<link rel="icon" href="cover-en.png"><link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Immigration in Finland (English)" href="feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="الهجرة في فنلندا (Arabic)" href="feed-ar.xml">
+<link rel="alternate" type="application/rss+xml" title="Maahanmuutto Suomessa (Finnish, text only)" href="feed-fi.xml">
+</head><body>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="index.html"><img src="cover-en.png" alt=""><span>Immigration in Finland<small data-i18n="brandSub">Daily podcast · Pax &amp; Alex</small></span></a>
+<nav class="main"><a href="index.html" data-i18n="navHome" aria-current="page">Etusivu · Home</a><a href="episodes.html" data-i18n="navEpisodes">Jaksot · Episodes</a><a href="about.html" data-i18n="navAbout">Tietoa · About</a><a href="contact.html" data-i18n="navContact">Yhteys · Contact</a></nav>
+<div class="langs" role="group" aria-label="Language / Kieli / اللغة">
+<button data-lang="fi" aria-pressed="false">Suomi</button><button data-lang="en" aria-pressed="true">English</button><button data-lang="ar" aria-pressed="false">العربية</button>
+</div></div></header>
+<main class="wrap">
 
-<div id="en">
-<h2>Latest episode — Episode 20, 26 December 2026</h2>
-<h3>Immigration in Finland: What Is Said About Us? Is Immigration Only Asylum? – Episode 20</h3>
-<p>Covering Friday 25 December 2026, an officially quiet Christmas Day with Migri closed and no new immigration law. In What is said about us, Pax and Alex test the picture of immigration as only asylum against Migri numbers from January to September 2026: family, work and study are the main routes, and first asylum applications are far fewer. Plus practical guidance on checking a residence permit before winter travel.</p>
-<div class="card"><h3>Listen in English — 5:24</h3><audio controls preload="none" src="episode-20-en.mp3"></audio><p><a href="episode-20-en.mp3">Download episode-20-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 6:08</h3><audio controls preload="none" src="episode-20-ar.mp3"></audio><p><a href="episode-20-ar.mp3">Download episode-20-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Episode 19, 25 December 2026</h2>
-<h3>Immigration in Finland: Safety in Oulu and the Deportation Initiative – Episode 19</h3>
-<p>Covering Thursday 24 December 2026, a quiet Christmas Eve with Migri closed and no new immigration law. Oulu police confirm a racist motive in the bicycle stabbings against victims with a foreign background; the suspect is remanded over five attempted murders, with no conviction yet. A citizens' initiative for automatic deportation passed 50,000 verified signatures, but it is a proposal for Parliament, not law. Plus practical guidance: 112, police reports, naming a suspected hate motive, and RIKU victim support.</p>
-<div class="card"><h3>Listen in English — 5:13</h3><audio controls preload="none" src="episode-19-en.mp3"></audio><p><a href="episode-19-en.mp3">Download episode-19-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:47</h3><audio controls preload="none" src="episode-19-ar.mp3"></audio><p><a href="episode-19-ar.mp3">Download episode-19-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Episode 18, 24 December 2026</h2>
-<h3>Immigration in Finland: What Is Said About Us? Do We Only Live Here, or Build a Home? – Episode 18</h3>
-<p>Covering Wednesday 23 December 2026, an officially quiet day with no new immigration law: in What is said about us, Pax and Alex test the claim that immigrants only live crowded and take, using the City of Helsinki study. About 300,000 people with a foreign background live in the capital region, employment growth this century has rested almost entirely on them, and owner-occupation is growing, but crowding and residential separation are real too. The capital cities' child-language idea is a proposal for the next government, not law. Plus Migri holiday hours.</p>
-<div class="card"><h3>Listen in English — 5:24</h3><audio controls preload="none" src="episode-18-en.mp3"></audio><p><a href="episode-18-en.mp3">Download episode-18-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:57</h3><audio controls preload="none" src="episode-18-ar.mp3"></audio><p><a href="episode-18-ar.mp3">Download episode-18-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Episode 17, 23 December 2026</h2>
-<h3>Immigration in Finland: What Is Said About Us? Who Really Votes in Helsinki? – Episode 17</h3>
-<p>Covering Tuesday 22 December 2026, an officially quiet day with no new immigration law: in What is said about us, Pax and Alex fact-check the claim that Helsinki's growth rests almost only on social-security immigration and newcomers vote left. City growth does depend on migration, but Migri's 2025 residence grounds are family, study and work; parliamentary voting is for Finnish citizens only, and municipal voting opens to non-EU citizens after two continuous years of residence. Plus Migri holiday hours and cheaper Finnish passports and identity cards in 2027.</p>
-<div class="card"><h3>Listen in English — 4:36</h3><audio controls preload="none" src="episode-17-en.mp3"></audio><p><a href="episode-17-en.mp3">Download episode-17-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 6:44</h3><audio controls preload="none" src="episode-17-ar.mp3"></audio><p><a href="episode-17-ar.mp3">Download episode-17-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Episode 16, 22 December 2026</h2>
-<h3>Immigration in Finland: Migri Fees in 2027 and the Citizenship Test – Episode 16</h3>
-<p>Covering Monday 21 December 2026: the Ministry of the Interior decree on Migri fees for 2027. An adult first residence permit online rises to 1,000 euros from 750, permanent residence online to 400 from 380, and the new citizenship test costs 310 euros. The society-knowledge requirement applies to citizenship applications from 1 March 2027, with a transition to 28 February. Budget early, apply online if you can, and do not submit an incomplete application only to avoid the test.</p>
-<div class="card"><h3>Listen in English — 4:30</h3><audio controls preload="none" src="episode-16-en.mp3"></audio><p><a href="episode-16-en.mp3">Download episode-16-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:36</h3><audio controls preload="none" src="episode-16-ar.mp3"></audio><p><a href="episode-16-ar.mp3">Download episode-16-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Episode 15, 21 December 2026</h2>
-<h3>Immigration in Finland: What Is Said About Us? Cheap Labour or One Set of Rules? – Episode 15</h3>
-<p>Covering Sunday 20 December 2026, an officially quiet day: in What is said about us, Pax and Alex fact-check a widely shared claim that workers from abroad are brought in for weaker wages. Finland's pay floor usually comes from the sector collective agreement, a foreign employee has the same rights at work, and the 2026 employed-person permit requires at least 1,600 euros gross a month. Plus holiday closures and emergency numbers.</p>
-<div class="card"><h3>Listen in English — 5:02</h3><audio controls preload="none" src="episode-15-en.mp3"></audio><p><a href="episode-15-en.mp3">Download episode-15-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:31</h3><audio controls preload="none" src="episode-15-ar.mp3"></audio><p><a href="episode-15-ar.mp3">Download episode-15-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Weekly summary — 14–20 December 2026</h2>
-<h3>Immigration in Finland: Weekly Summary, 14–20 December 2026</h3>
-<p>The week of dates: approved student rules with a one-year family wait from 5 April 2027 and language proof from 4 October 2027, Migri's citizenship-queue warning and citizenship-test preparation, Helsinki's debate over who decides a child's Finnish curriculum, a fact-check of unemployment and work claims, organisation grants still only a proposal, and holiday closures. Sunday brought no new law or Migri bulletin.</p>
-<div class="card"><h3>Listen in English — 5:33</h3><audio controls preload="none" src="weekly-2026-12-20-en.mp3"></audio><p><a href="weekly-2026-12-20-en.mp3">Download weekly-2026-12-20-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 7:45</h3><audio controls preload="none" src="weekly-2026-12-20-ar.mp3"></audio><p><a href="weekly-2026-12-20-ar.mp3">Download weekly-2026-12-20-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 14, 20 December 2026</h2>
-<h3>Immigration in Finland: Who Decides a Child's Finnish Curriculum? – Episode 14</h3>
-<p>Covering Saturday 19 December 2026: Helsinki Mayor Daniel Sazonov proposed that teachers and schools decide whether a child studies Finnish as a first language or as a second language. It is a proposal, not a new law — today teachers assess and recommend, and the guardian decides. Yle found 38 schools where over half of pupils study Finnish as a second language, and the national goal is a clear path from second-language support to the first-language curriculum. Plus the Migri desk holiday closure at International House Helsinki.</p>
-<div class="card"><h3>Listen in English — 4:47</h3><audio controls preload="none" src="episode-14-en.mp3"></audio><p><a href="episode-14-en.mp3">Download episode-14-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:56</h3><audio controls preload="none" src="episode-14-ar.mp3"></audio><p><a href="episode-14-ar.mp3">Download episode-14-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 13, 19 December 2026</h2>
-<h3>Immigration in Finland: What Is Said About Us? Unemployment and Work – Episode 13</h3>
-<p>Covering Friday 18 December 2026, a quiet official day and International Migrants Day: in What is said about us, Pax and Alex fact-check a widely shared claim linking more than three hundred thousand unemployed people in Finland with more immigration. About fourteen percent of unemployed jobseekers were foreign citizens, work-based permit applications grew, and legitimate criticism is separated from generalisation.</p>
-<div class="card"><h3>Listen in English — 4:21</h3><audio controls preload="none" src="episode-13-en.mp3"></audio><p><a href="episode-13-en.mp3">Download episode-13-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:12</h3><audio controls preload="none" src="episode-13-ar.mp3"></audio><p><a href="episode-13-ar.mp3">Download episode-13-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 12, 18 December 2026</h2>
-<h3>Immigration in Finland: Students, Language and a One-Year Family Wait – Episode 12</h3>
-<p>Covering Thursday 17 December 2026: Migri explained approved amendments to the Researcher and Student Act entering into force in stages in 2027. From 5 April 2027 a student's family member will as a rule need the student to have lived in Finland with a residence permit for at least one year, with a nine-month maximum processing time. From 4 October 2027 study-permit applicants must prove sufficient language skills. The required financial-resources amount is not changed.</p>
-<div class="card"><h3>Listen in English — 4:57</h3><audio controls preload="none" src="episode-12-en.mp3"></audio><p><a href="episode-12-en.mp3">Download episode-12-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:42</h3><audio controls preload="none" src="episode-12-ar.mp3"></audio><p><a href="episode-12-ar.mp3">Download episode-12-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 11, 17 December 2026</h2>
-<h3>Immigration in Finland: Faster Queue, Faster No? – Episode 11</h3>
-<p>Covering Wednesday 16 December 2026: Migri will take new citizenship applications up for processing faster from the beginning of 2027 and warns against applying before all requirements are met, because a negative decision may come sooner and the fee is not refunded. Migri also published issue two of its Maahanmuutosta magazine on the two systems of residence permits and protection.</p>
-<div class="card"><h3>Listen in English — 4:11</h3><audio controls preload="none" src="episode-11-en.mp3"></audio><p><a href="episode-11-en.mp3">Download episode-11-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 7:14</h3><audio controls preload="none" src="episode-11-ar.mp3"></audio><p><a href="episode-11-ar.mp3">Download episode-11-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 10, 16 December 2026</h2>
-<h3>Immigration in Finland: A New Digital Door, Who Is It For? Episode 10</h3>
-<p>Covering Tuesday 15 December 2026: no new immigration law and no new Migri customer bulletin that day, but a new Suomi.fi identity linking service — a foreign identification tool can be linked to an existing identity and Finnish personal identity code, in the first phase practically only Swedish and Estonian tools. Friday 18 December is both World Arabic Language Day and International Migrants Day.</p>
-<div class="card"><h3>Listen in English — 5:35</h3><audio controls preload="none" src="episode-10-en.mp3"></audio><p><a href="episode-10-en.mp3">Download episode-10-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 6:18</h3><audio controls preload="none" src="episode-10-ar.mp3"></audio><p><a href="episode-10-ar.mp3">Download episode-10-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 9, 15 December 2026</h2>
-<h3>Immigration in Finland: Prepare Calmly, the Decision Is Still Ahead – Episode 9</h3>
-<p>Covering Monday 14 December 2026: how to prepare for Finland's citizenship test — civic-knowledge requirement for ages 18–64 filing on or after 1 March 2027, pass before applying, official study material around New Year — and the Finnish Refugee Council and Refugee Advice Centre named among organisations facing complete grant withdrawal under Minister Wille Rydman's proposal, which is not yet a final decision; decisions come in January 2027.</p>
-<div class="card"><h3>Listen in English — 4:34</h3><audio controls preload="none" src="episode-9-en.mp3"></audio><p><a href="episode-9-en.mp3">Download episode-9-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 5:35</h3><audio controls preload="none" src="episode-9-ar.mp3"></audio><p><a href="episode-9-ar.mp3">Download episode-9-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 8, 14 December 2026</h2>
-<h3>Immigration in Finland: What Happened Yesterday? Episode 8</h3>
-<p>A quiet Sunday with no new immigration law — so we look at what was discussed over the weekend and the three dates ahead: record removals (about 2,800 foreign nationals removed January–October 2026), the STEA grants proposal awaiting January 2027 decisions, the civic-knowledge requirement for citizenship applications from 1 March 2027, the closure of Migri's Kuopio and Lahti service points on 23 April 2027, and Lucia Day in Helsinki.</p>
-<div class="card"><h3>Listen in English — 5:38</h3><audio controls preload="none" src="episode-8-en.mp3"></audio><p><a href="episode-8-en.mp3">Download episode-8-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 6:50</h3><audio controls preload="none" src="episode-8-ar.mp3"></audio><p><a href="episode-8-ar.mp3">Download episode-8-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Weekly summary — 7–13 December 2026</h2>
-<h3>Immigration in Finland: Weekly Summary, 7–13 December 2026</h3>
-<p>The week in one episode: the Finns Party immigration programme, the student social-assistance rule in force from 8 December, the JHL Nordic comparison, Migri's crackdown on agencies filling Enter Finland applications, the STEA funding proposal, the announced one-year family wait for students from 5 April 2027, and Saturday's protection and trust stories.</p>
-<div class="card"><h3>Listen in English — 5:51</h3><audio controls preload="none" src="weekly-2026-12-13-en.mp3"></audio><p><a href="weekly-2026-12-13-en.mp3">Download weekly-2026-12-13-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 7:22</h3><audio controls preload="none" src="weekly-2026-12-13-ar.mp3"></audio><p><a href="weekly-2026-12-13-ar.mp3">Download weekly-2026-12-13-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio.</p>
-<h2>Latest episode — Episode 7, 13 December 2026</h2>
-<h3>Immigration in Finland: What Happened Yesterday? Episode 7</h3>
-<p>Saturday brought no new immigration law. Instead, three stories asked the same question from different sides: when a migrant is harmed, cheated or silenced, does the system protect them — and when the system itself is cheated, what happens to trust?</p>
-<ul>
-<li>More than 200 former Thai berry pickers demonstrated in Bangkok on 8–9 December, demanding compensation and unpaid wages for work in Finland and Sweden. Their union wants a compensation fund rather than waiting for courts and appeals. In June 2026, the Lapland District Court convicted in the Polarica case on 78 human-trafficking offences, with about €500,000 in compensation and about €400,000 in legal costs — rulings still subject to appeal. The Finnish embassy cannot intervene in independent courts.</li>
-<li>At the University of Turku on Saturday, Yulia Dergacheva defended a dissertation on workplace sexual harassment, migrant women and Nordic gender justice. When a residence permit is tied to a job, a worker may have only about three months to find new work — so harassment often goes unreported and justice, in her phrase, vanishes.</li>
-<li>The YKI language-test fraud revealed by the Border Guard on Thursday 10 December was still being discussed on Saturday: fluent speakers are suspected of taking YKI tests for others using forged documents. More than 100 people are suspected of paying €5,000–6,000 each between 2022 and 2026, more than 10 citizenships may have been granted fraudulently, and there are 147 suspected offences with over 70 suspects. Migri is assessing pending and past cases; pending applications may be rejected and fraudulently obtained citizenship or permanent permits may be lost.</li>
-</ul>
-<div class="card"><h3>Listen in English — 4:39</h3><audio controls preload="none" src="episode-7-en.mp3"></audio><p><a href="episode-7-en.mp3">Download episode-7-en.mp3</a></p></div>
-<div class="card"><h3>Listen in Arabic — 6:07</h3><audio controls preload="none" src="episode-7-ar.mp3"></audio><p><a href="episode-7-ar.mp3">Download episode-7-ar.mp3</a></p></div>
-<p class="note">Finnish: written text only, no Finnish audio. See the Finnish section below.</p>
-</div>
+<section class="hero"><div><h1 data-i18n="heroTitle">Immigration in Finland</h1>
+<p data-i18n="heroText">A daily dialogue about immigration in Finland: politics, changing laws and everyday life. Arabic and English audio; Finnish as written text only.</p>
+<a class="btn" href="#latest" data-i18n="heroListen">▶ Latest episode</a><a class="btn ghost" href="episodes.html" data-i18n="heroAll">All episodes</a></div>
+<img src="cover-en.png" alt="Immigration in Finland podcast cover"></section>
+<section id="latest"><h2 class="section" data-i18n="latest">Latest episode</h2><p class="sub" data-i18n="latestSub">Newest first. Press play in Arabic or English.</p>
+<div data-episodes="latest"><article class="card episode" data-kind="daily"><div class="meta"><span class="badge">Daily episode</span><time datetime="2026-12-26">2026-12-26</time></div><h3>Immigration in Finland: What Is Said About Us? Is Immigration Only Asylum? – Episode 20</h3><div class="players"><div class="player"><label>🎧 Listen in Arabic · 6:08</label><audio controls preload="none" src="episode-20-ar.mp3"></audio><a class="dl" href="episode-20-ar.mp3">Download MP3</a></div><div class="player"><label>🎧 Listen in English · 5:24</label><audio controls preload="none" src="episode-20-en.mp3"></audio><a class="dl" href="episode-20-en.mp3">Download MP3</a></div></div><p class="finote">Suomeksi: vain kirjoitettu teksti, ei suomenkielistä ääntä. · Finnish: written text only, no Finnish audio.</p></article></div></section>
+<section><h2 class="section" data-i18n="recent">Recent episodes</h2><p class="sub" data-i18n="recentSub">The latest recordings. The full archive is on the Episodes page.</p>
+<div data-episodes="recent"><article class="card episode" data-kind="daily"><div class="meta"><span class="badge">Daily episode</span><time datetime="2026-12-25">2026-12-25</time></div><h3>Immigration in Finland: Safety in Oulu and the Deportation Initiative – Episode 19</h3><div class="players"><div class="player"><label>🎧 Listen in Arabic · 5:47</label><audio controls preload="none" src="episode-19-ar.mp3"></audio><a class="dl" href="episode-19-ar.mp3">Download MP3</a></div><div class="player"><label>🎧 Listen in English · 5:13</label><audio controls preload="none" src="episode-19-en.mp3"></audio><a class="dl" href="episode-19-en.mp3">Download MP3</a></div></div><p class="finote">Suomeksi: vain kirjoitettu teksti, ei suomenkielistä ääntä. · Finnish: written text only, no Finnish audio.</p></article><article class="card episode" data-kind="daily"><div class="meta"><span class="badge">Daily episode</span><time datetime="2026-12-24">2026-12-24</time></div><h3>Immigration in Finland: What Is Said About Us? Do We Only Live Here, or Build a Home? – Episode 18</h3><div class="players"><div class="player"><label>🎧 Listen in Arabic · 5:57</label><audio controls preload="none" src="episode-18-ar.mp3"></audio><a class="dl" href="episode-18-ar.mp3">Download MP3</a></div><div class="player"><label>🎧 Listen in English · 5:24</label><audio controls preload="none" src="episode-18-en.mp3"></audio><a class="dl" href="episode-18-en.mp3">Download MP3</a></div></div><p class="finote">Suomeksi: vain kirjoitettu teksti, ei suomenkielistä ääntä. · Finnish: written text only, no Finnish audio.</p></article><article class="card episode" data-kind="daily"><div class="meta"><span class="badge">Daily episode</span><time datetime="2026-12-23">2026-12-23</time></div><h3>Immigration in Finland: What Is Said About Us? Who Really Votes in Helsinki? – Episode 17</h3><div class="players"><div class="player"><label>🎧 Listen in Arabic · 6:44</label><audio controls preload="none" src="episode-17-ar.mp3"></audio><a class="dl" href="episode-17-ar.mp3">Download MP3</a></div><div class="player"><label>🎧 Listen in English · 4:36</label><audio controls preload="none" src="episode-17-en.mp3"></audio><a class="dl" href="episode-17-en.mp3">Download MP3</a></div></div><p class="finote">Suomeksi: vain kirjoitettu teksti, ei suomenkielistä ääntä. · Finnish: written text only, no Finnish audio.</p></article><article class="card episode" data-kind="daily"><div class="meta"><span class="badge">Daily episode</span><time datetime="2026-12-22">2026-12-22</time></div><h3>Immigration in Finland: Migri Fees in 2027 and the Citizenship Test – Episode 16</h3><div class="players"><div class="player"><label>🎧 Listen in Arabic · 5:36</label><audio controls preload="none" src="episode-16-ar.mp3"></audio><a class="dl" href="episode-16-ar.mp3">Download MP3</a></div><div class="player"><label>🎧 Listen in English · 4:30</label><audio controls preload="none" src="episode-16-en.mp3"></audio><a class="dl" href="episode-16-en.mp3">Download MP3</a></div></div><p class="finote">Suomeksi: vain kirjoitettu teksti, ei suomenkielistä ääntä. · Finnish: written text only, no Finnish audio.</p></article></div>
+<p><a href="episodes.html" data-i18n="viewAll">View all episodes →</a></p></section>
+<section><h2 class="section" data-i18n="howTitle">How this podcast works</h2><div class="grid">
+<div class="tile"><h3 data-i18n="tile1t">🎙️ Every day</h3><p data-i18n="tile1p">A daily episode about the previous day, a weekly summary on Sundays, and a monthly summary on the last day of the month.</p></div>
+<div class="tile"><h3 data-i18n="tile2t">🌍 Three languages</h3><p data-i18n="tile2p">Audio in Arabic and English. Finnish is written text only — there is no Finnish audio.</p></div>
+<div class="tile"><h3 data-i18n="tile3t">📰 Credible sources</h3><p data-i18n="tile3p">Grounded in Migri, Parliament, the Government, the Ministry of the Interior and Yle.</p></div>
+</div></section>
 
-<div id="ar" style="display:none" lang="ar">
-<h2>أحدث حلقة — الحلقة 20، 26 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ماذا يُقال عنّا؟ هل الهجرة لجوء فقط؟ – الحلقة 20</h3>
-<p>عن الجمعة 25 ديسمبر 2026، يوم عيد ميلاد هادئ رسمياً وميغري مغلقة وبلا قانون هجرة جديد. في ماذا يُقال عنّا؟ يختبر باكس وأليكس صورة الهجرة كلجوء فقط بأرقام ميغري من كانون الثاني إلى أيلول 2026: العائلة والعمل والدراسة هي الأساس، وطلبات اللجوء الأولى أقل بكثير. مع إرشاد عملي عن فحص تصريح الإقامة قبل سفر الشتاء.</p>
-<div class="card"><h3>استمع بالعربية — 6:08</h3><audio controls preload="none" src="episode-20-ar.mp3"></audio><p><a href="episode-20-ar.mp3">تنزيل episode-20-ar.mp3</a></p></div>
-<div class="card"><h3>استمع بالإنجليزية — 5:24</h3><audio controls preload="none" src="episode-20-en.mp3"></audio><p><a href="episode-20-en.mp3">تنزيل episode-20-en.mp3</a></p></div>
-<p class="note">الفنلندية: نص مكتوب فقط، لا صوت فنلندي.</p>
-<h2>الحلقة 19، 25 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: الأمان في أولّو ومبادرة الترحيل – الحلقة 19</h3>
-<p>عن الخميس 24 ديسمبر 2026، ليلة عيد ميلاد هادئة وميغري مغلقة وبلا قانون هجرة جديد. شرطة أولّو تؤكد الدافع العنصري في طعنات الدراجة ضد ضحايا من خلفية أجنبية؛ المشتبه به محبوس احتياطياً في خمس محاولات قتل، بلا إدانة بعد. مبادرة مواطنين للترحيل التلقائي تجاوزت 50,000 توقيع معتمد، لكنها اقتراح أمام البرلمان وليست قانوناً. مع إرشاد عملي: الطوارئ 112، بلاغ الشرطة، ذكر دافع الكراهية المشتبه به، ودعم الضحايا ريكو.</p>
-<div class="card"><h3>استمع بالعربية — 5:47</h3><audio controls preload="none" src="episode-19-ar.mp3"></audio><p><a href="episode-19-ar.mp3">تنزيل episode-19-ar.mp3</a></p></div>
-<div class="card"><h3>استمع بالإنجليزية — 5:13</h3><audio controls preload="none" src="episode-19-en.mp3"></audio><p><a href="episode-19-en.mp3">تنزيل episode-19-en.mp3</a></p></div>
-<p class="note">الفنلندية: نص مكتوب فقط، لا صوت فنلندي.</p>
-<h2>الحلقة 18، 24 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ماذا يُقال عنّا؟ هل نسكن فقط أم نبني بيتاً؟ – الحلقة 18</h3>
-<p>عن الأربعاء 23 ديسمبر 2026، يوم رسمي هادئ بلا قانون هجرة جديد: في فقرة ماذا يُقال عنّا، يفحص باكس وأليكس ادعاء أن المهاجرين يسكنون مزدحمين ويأخذون فقط، بدراسة مدينة هلسنكي. نحو 300 ألف من خلفية أجنبية في منطقة العاصمة، ونمو العاملين في هذا القرن اعتمد تقريباً كلياً عليهم، والملكية تنمو، لكن الازدحام والانفصال السكني حقيقيان أيضاً. فكرة مدن العاصمة بشأن لغة الأطفال اقتراح للحكومة المقبلة، وليست قانوناً. مع مواعيد ميغري في العطلة.</p>
-<div class="card"><h3>استمع بالعربية — 5:57</h3><audio controls preload="none" src="episode-18-ar.mp3"></audio><p><a href="episode-18-ar.mp3">تنزيل episode-18-ar.mp3</a></p></div>
-<div class="card"><h3>استمع بالإنجليزية — 5:24</h3><audio controls preload="none" src="episode-18-en.mp3"></audio><p><a href="episode-18-en.mp3">تنزيل episode-18-en.mp3</a></p></div>
-<p class="note">الفنلندية: نص مكتوب فقط، لا صوت فنلندي.</p>
-<h2>الحلقة 17، 23 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ماذا يُقال عنّا؟ من يصوّت فعلاً في هلسنكي؟ – الحلقة 17</h3>
-<p>عن الثلاثاء 22 ديسمبر 2026، يوم رسمي هادئ بلا قانون هجرة جديد: في فقرة ماذا يُقال عنّا، يفحص باكس وأليكس ادعاء أن نمو هلسنكي يقوم تقريباً فقط على هجرة الضمان الاجتماعي وأن القادمين الجدد يصوّتون لليسار. نمو المدينة يعتمد فعلاً على الانتقال، لكن أسباب الإقامة في أرقام ميغري 2025 عائلية ودراسية وعملية؛ والتصويت البرلماني للمواطنين الفنلنديين فقط، والبلدي لغير مواطني الاتحاد بعد سنتين متواصلتين. مع مواعيد ميغري في العطل وانخفاض رسوم جواز السفر وبطاقة الهوية الفنلنديين في 2027.</p>
-<div class="card"><h3>استمع بالعربية — 6:44</h3><audio controls preload="none" src="episode-17-ar.mp3"></audio><p><a href="episode-17-ar.mp3">تنزيل episode-17-ar.mp3</a></p></div>
-<div class="card"><h3>استمع بالإنجليزية — 4:36</h3><audio controls preload="none" src="episode-17-en.mp3"></audio><p><a href="episode-17-en.mp3">تنزيل episode-17-en.mp3</a></p></div>
-<p class="note">الفنلندية: نص مكتوب فقط، لا صوت فنلندي.</p>
-<h2>الحلقة 16، 22 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: رسوم ميغري في 2027 واختبار الجنسية – الحلقة 16</h3>
-<p>عن الاثنين 21 ديسمبر 2026: مرسوم وزارة الداخلية لرسوم ميغري في 2027. أول إقامة للبالغ إلكترونياً ترتفع إلى 1000 يورو من 750، والإقامة الدائمة إلكترونياً إلى 400 من 380، واختبار الجنسية الجديد 310 يورو. شرط معرفة المجتمع يسري على طلبات الجنسية من 1 مارس 2027 مع فترة انتقالية حتى 28 فبراير. جهّز ميزانيتك مبكراً، وقدّم إلكترونياً إن استطعت، ولا تقدّم طلباً ناقصاً هرباً من الاختبار.</p>
-<div class="card"><h3>استمع بالعربية — 5:36</h3><audio controls preload="none" src="episode-16-ar.mp3"></audio><p><a href="episode-16-ar.mp3">تنزيل episode-16-ar.mp3</a></p></div>
-<div class="card"><h3>استمع بالإنجليزية — 4:30</h3><audio controls preload="none" src="episode-16-en.mp3"></audio><p><a href="episode-16-en.mp3">تنزيل episode-16-en.mp3</a></p></div>
-<p class="note">الفنلندية: نص مكتوب فقط، لا صوت فنلندي.</p>
-<h2>الحلقة 15، 21 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ماذا يُقال عنّا؟ عمالة رخيصة أم قواعد واحدة؟ – الحلقة 15</h3>
-<p>تغطي الأحد 20 ديسمبر 2026، يوماً رسمياً هادئاً: في فقرة ماذا يُقال عنّا، يفحص باكس وأليكس ادعاءً واسع الانتشار بأن العمال من الخارج يُجلبون بأجور أضعف. حد الأجر في فنلندا يأتي غالباً من الاتفاق الجماعي للقطاع، وللعامل الأجنبي الحقوق نفسها في العمل، وتصريح الشخص العامل في 2026 يحتاج إلى 1600 يورو إجمالياً شهرياً على الأقل. مع إغلاقات العطلات وأرقام الطوارئ.</p>
-<div class="card"><h3>استمع بالإنجليزية — 5:02</h3><audio controls preload="none" src="episode-15-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 5:31</h3><audio controls preload="none" src="episode-15-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>ملخص الأسبوع — 14–20 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ملخص الأسبوع، 14–20 ديسمبر 2026</h3>
-<p>أسبوع التواريخ: قواعد الطلاب المعتمدة مع انتظار عائلة سنة من 5 أبريل 2027 وإثبات اللغة من 4 أكتوبر 2027، تحذير ميغري بشأن طابور الجنسية والاستعداد لاختبار الجنسية، نقاش هلسنكي حول من يقرّر منهج الفنلندية للطفل، تدقيق ادّعاءات البطالة والعمل، منح المنظمات التي ما تزال اقتراحاً، واحتفال هلسنكي بالمواطنين الجدد وإغلاقات العطلات. الأحد لم يجلب قانوناً جديداً ولا نشرة جديدة من ميغري.</p>
-<div class="card"><h3>استمع بالإنجليزية — 5:33</h3><audio controls preload="none" src="weekly-2026-12-20-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 7:45</h3><audio controls preload="none" src="weekly-2026-12-20-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 14، 20 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: من يقرّر منهج الفنلندية للطفل؟ – الحلقة 14</h3>
-<p>تغطي السبت 19 ديسمبر 2026: اقترح عمدة هلسنكي دانيال سازونوف أن يقرّر المعلّمون والمدارس ما إذا كان الطفل يدرس الفنلندية لغة أولى أم لغة ثانية. هذا اقتراح وليس قانوناً جديداً — اليوم يقيّم المعلّمون ويوصون، ويقرّر وليّ الأمر. وجدت يله 38 مدرسة يدرس فيها أكثر من نصف التلاميذ الفنلندية لغة ثانية، والهدف الوطني طريق واضح من دعم اللغة الثانية إلى منهج اللغة الأولى. مع إغلاق مكتب ميغري في البيت الدولي في هلسنكي خلال العطلات.</p>
-<div class="card"><h3>استمع بالإنجليزية — 4:47</h3><audio controls preload="none" src="episode-14-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 5:56</h3><audio controls preload="none" src="episode-14-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 13، 19 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ماذا يُقال عنّا؟ البطالة والعمل – الحلقة 13</h3>
-<p>تغطي الجمعة 18 ديسمبر 2026، يوماً رسمياً هادئاً واليوم العالمي للمهاجرين: في فقرة ماذا يُقال عنّا، يتحقق باكس وأليكس من ادعاء منتشر يربط أكثر من ثلاثمئة ألف عاطل في فنلندا بمزيد من الهجرة. نحو أربعة عشر في المئة من الباحثين عن عمل العاطلين كانوا مواطنين أجانب، وطلبات تصاريح العمل زادت، والنقد المشروع يُفصل عن التعميم.</p>
-<div class="card"><h3>استمع بالإنجليزية — 4:21</h3><audio controls preload="none" src="episode-13-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 5:12</h3><audio controls preload="none" src="episode-13-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 12، 18 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: الطلاب واللغة وانتظار العائلة سنة – الحلقة 12</h3>
-<p>تغطي الخميس 17 ديسمبر 2026: شرحت ميغري تعديلات موافقاً عليها في قانون الباحثين والطلاب تدخل حيز التنفيذ على مراحل في 2027. من 5 أبريل 2027 سيحتاج فرد عائلة الطالب كقاعدة عامة إلى أن يكون الطالب قد عاش في فنلندا بتصريح إقامة سنة على الأقل، مع حد أقصى للمعالجة تسعة أشهر. ومن 4 أكتوبر 2027 يجب إثبات مهارات لغوية كافية لتصريح الدراسة. مبلغ الموارد المالية المطلوب لا يتغيّر.</p>
-<div class="card"><h3>استمع بالإنجليزية — 4:57</h3><audio controls preload="none" src="episode-12-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 5:42</h3><audio controls preload="none" src="episode-12-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 11، 17 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: طابور أسرع، ورفض أسرع؟ – الحلقة 11</h3>
-<p>تغطي الأربعاء 16 ديسمبر 2026: ميغري ستأخذ طلبات الجنسية الجديدة للمعالجة أسرع منذ بداية 2027، وتحذر من التقديم قبل استيفاء كل الشروط لأن القرار السلبي قد يأتي أسرع والرسم لا يُعاد. كما صدر العدد الثاني من مجلة Maahanmuutosta عن نظامي تصاريح الإقامة والحماية.</p>
-<div class="card"><h3>استمع بالإنجليزية — 4:11</h3><audio controls preload="none" src="episode-11-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 7:14</h3><audio controls preload="none" src="episode-11-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 10، 16 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: باب رقمي جديد، من يستطيع فعلاً أن يعبر منه؟ الحلقة 10</h3>
-<p>تغطي الثلاثاء 15 ديسمبر 2026: لا قانون هجرة جديد ولا نشرة عملاء جديدة من ميغري ذلك اليوم، لكن خدمة ربط هوية جديدة في تعريف Suomi.fi — يمكن ربط أداة تعريف أجنبية بهوية ورقم هوية شخصي فنلندي موجودين أصلاً، في المرحلة الأولى عملياً فقط أدوات التعريف السويدية والإستونية. الجمعة 18 ديسمبر هو اليوم العالمي للغة العربية واليوم الدولي للمهاجرين معاً.</p>
-<div class="card"><h3>استمع بالإنجليزية — 5:35</h3><audio controls preload="none" src="episode-10-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 6:18</h3><audio controls preload="none" src="episode-10-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 9، 15 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: استعد بهدوء، والقرار ما زال أمامنا – الحلقة 9</h3>
-<p>تغطي الاثنين 14 ديسمبر 2026: كيف تستعد لاختبار الجنسية الفنلندية — شرط المعرفة المدنية لمن أعمارهم 18–64 ويقدمون في 1 مارس 2027 أو بعده، النجاح قبل التقديم، المادة الرسمية حول رأس السنة — والمجلس الفنلندي للاجئين ومركز استشارات اللاجئين بين من يواجهون سحباً كاملاً للمنح بموجب اقتراح الوزير فيلي ريدمان، وهو ليس قراراً نهائياً بعد؛ القرارات في يناير 2027.</p>
-<div class="card"><h3>استمع بالإنجليزية — 4:34</h3><audio controls preload="none" src="episode-9-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 5:35</h3><audio controls preload="none" src="episode-9-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-<h2>أحدث حلقة — الحلقة 7، 13 ديسمبر 2026</h2>
-<h3>الهجرة في فنلندا: ماذا حدث أمس؟ الحلقة السابعة</h3>
-<p>يوم السبت لم يحمل قانون هجرة جديداً. بدلاً من ذلك، طرحت ثلاث قصص السؤال نفسه من جوانب مختلفة: عندما يتضرر مهاجر أو يُخدع أو يُسكَت، هل يحميه النظام؟ وعندما يُخدع النظام نفسه، ماذا يحدث للثقة؟</p>
-<ul>
-<li>أكثر من 200 من جامعي التوت التايلانديين السابقين تظاهروا في بانكوك يومي 8 و9 ديسمبر، مطالبين بتعويضات وأجور غير مدفوعة عن عملهم في فنلندا والسويد. نقابتهم تريد صندوق تعويضات بدلاً من انتظار المحاكم والاستئنافات. وفي يونيو 2026 أدانت محكمة لابلاند المحلية في قضية Polarica بـ78 جريمة اتجار بالبشر، مع نحو 500 ألف يورو تعويضات ونحو 400 ألف يورو تكاليف قانونية — والأحكام ما زالت قابلة للاستئناف. والسفارة الفنلندية لا تستطيع التدخل في محاكم مستقلة.</li>
-<li>في جامعة توركو يوم السبت، دافعت يوليا ديرغاتشيفا عن أطروحة دكتوراه حول التحرش الجنسي في أماكن العمل والنساء المهاجرات والعدالة الجندرية في دول الشمال. عندما يرتبط تصريح الإقامة بوظيفة، قد لا يكون أمام العاملة سوى نحو ثلاثة أشهر للعثور على عمل جديد — لذلك غالباً لا يُبلَّغ عن التحرش وتختفي العدالة، بتعبيرها.</li>
-<li>قضية الاحتيال في اختبار اللغة YKI التي كشفتها حرس الحدود يوم الخميس 10 ديسمبر ما زالت تُناقش يوم السبت: يُشتبه في أن متحدثين طليقين خضعوا لاختبارات YKI نيابة عن آخرين بوثائق مزورة. ويُشتبه في أن أكثر من 100 شخص دفعوا 5,000–6,000 يورو لكل منهم بين 2022 و2026، وأن أكثر من 10 جنسيات مُنحت بالاحتيال، وهناك 147 جريمة مشتبهاً بها وأكثر من 70 مشتبهاً بهم. وتقيّم Migri الطلبات المعلقة والسابقة؛ فقد تُرفض الطلبات المعلقة وتُلغى الجنسية أو التصاريح الدائمة التي حُصل عليها بالاحتيال.</li>
-</ul>
-<div class="card"><h3>استمع بالإنجليزية — 4:39</h3><audio controls preload="none" src="episode-7-en.mp3"></audio></div>
-<div class="card"><h3>استمع بالعربية — 6:07</h3><audio controls preload="none" src="episode-7-ar.mp3"></audio></div>
-<p class="note">الفنلندية: نص مكتوب فقط، بدون صوت فنلندي.</p>
-</div>
-
-<div id="fi" style="display:none" lang="fi">
-<h2>Uusin jakso — Jakso 20, 26. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa: Mitä meistä sanotaan? Onko maahanmuutto vain turvapaikkaa? – Jakso 20</h3>
-<p>Perjantai 25.12.2026 oli hiljainen joulupäivä, Migri suljettu eikä uutta maahanmuuttolakia. Mitä meistä sanotaan? -osiossa testataan kuvaa maahanmuutosta vain turvapaikkana Migrin tammi–syyskuun 2026 luvuilla: perhe, työ ja opiskelu ovat pääreitit, ja ensimmäisiä turvapaikkahakemuksia on selvästi vähemmän. Lisäksi käytännön ohjeet oleskeluluvan tarkistamisesta ennen talvimatkaa. Tämä suomenkielinen versio on kirjoitettua tekstiä, ei ääntä.</p>
-<p class="note">Suomi: vain kirjoitettu teksti, ei suomenkielistä ääntä.</p>
-<h2>Jakso 19, 25. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa: Turvallisuus Oulussa ja karkotusaloite – Jakso 19</h3>
-<p>Torstai 24.12.2026 oli hiljainen jouluaatto, Migri suljettu eikä uutta maahanmuuttolakia. Oulun poliisi vahvistaa rasistisen motiivin polkupyöräpuukotuksissa ulkomaalaistaustaisia uhreja vastaan; epäilty on vangittu viidestä murhan yrityksestä, tuomiota ei vielä ole. Kansalaisaloite automaattisesta karkottamisesta ylitti 50 000 vahvistettua kannatusilmoitusta, mutta se on ehdotus eduskunnalle, ei laki. Lisäksi käytännön ohjeet: 112, rikosilmoitus, vihamotiivin mainitseminen ja RIKUn tuki. Tämä suomenkielinen versio on kirjoitettua tekstiä, ei ääntä.</p>
-<p class="note">Suomi: vain kirjoitettu teksti, ei suomenkielistä ääntä.</p>
-<h2>Jakso 18, 24. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa: Mitä meistä sanotaan? Asummeko vain vai rakennamme kodin? – Jakso 18</h3>
-<p>Keskiviikko 23.12.2026 oli virallisesti hiljainen päivä ilman uutta maahanmuuttolakia. Osiossa Mitä meistä sanotaan Pax ja Alex tarkistavat Helsingin kaupungin tutkimuksella väitteen, jonka mukaan maahanmuuttajat vain asuvat ahtaasti ja ottavat: pääkaupunkiseudulla on noin 300 000 ulkomaalaistaustaista, työllisten kasvu on tällä vuosisadalla perustunut miltei täysin heihin ja omistusasuminen yleistyy, mutta ahtaus ja alueellinen eriytyminen ovat myös todellisia. Pääkaupunkiseudun kaupunkien lasten kieltä koskeva ajatus on ehdotus seuraavalle hallitukselle, ei laki. Lisäksi Migrin jouluajat. Tämä suomenkielinen versio on kirjoitettua tekstiä, ei ääntä.</p>
-<p class="note">Suomi: vain kirjoitettu teksti, ei suomenkielistä ääntä.</p>
-<h2>Jakso 17, 23. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa: Mitä meistä sanotaan? Kuka Helsingissä oikeasti äänestää? – Jakso 17</h3>
-<p>Tiistai 22.12.2026 oli virallisesti hiljainen päivä ilman uutta maahanmuuttolakia. Osiossa Mitä meistä sanotaan tarkistetaan väite, jonka mukaan Helsingin kasvu perustuu lähes yksinomaan sosiaaliturvaperäiseen maahanmuuttoon ja uudet tulijat äänestävät vasemmistoa: kaupungin kasvu riippuu muuttoliikkeestä, mutta Migrin vuoden 2025 oleskeluperusteet ovat perhe, opiskelu ja työ; eduskuntavaaleissa äänestävät vain Suomen kansalaiset ja kuntavaaleissa EU:n ulkopuoliset kahden vuoden yhtäjaksoisen kotikunnan jälkeen. Lisäksi Migrin jouluajat sekä halpenevat passin ja henkilökortin maksut vuonna 2027. Tämä suomenkielinen versio on kirjoitettua tekstiä, ei ääntä.</p>
-<p class="note">Suomi: vain kirjoitettu teksti, ei suomenkielistä ääntä.</p>
-<h2>Jakso 16, 22. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 16: Migrin maksut vuonna 2027 ja kansalaisuuskoe</h3>
-<p>Maanantai 21.12.2026: sisäministeriön asetus Migrin maksuista vuodelle 2027. Täysi-ikäisen ensimmäisen oleskeluluvan sähköinen hakemus nousee 750 eurosta 1000 euroon, pysyvän oleskeluluvan sähköinen hakemus 380 eurosta 400 euroon ja kansalaisuuskoe maksaa 310 euroa. Yhteiskuntatietoedellytys koskee 1.3.2027 alkaen jätettäviä kansalaisuushakemuksia, siirtymäaika 28.2.2027 asti. Tämä suomenkielinen versio on kirjoitettua tekstiä, ei ääntä.</p>
-<p class="note">Suomi: vain kirjoitettu teksti, ei suomenkielistä ääntä.</p>
-<h2>Jakso 15, 21. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 15: Mitä meistä sanotaan? Halpaa työvoimaa vai samat säännöt?</h3>
-<p>Sunnuntai 20.12.2026 oli virallisesti hiljainen päivä: osiossa Mitä meistä sanotaan Pax ja Alex tarkistavat laajasti levinneen väitteen, jonka mukaan työntekijöitä tuodaan ulkomailta heikommilla palkoilla. Palkan alaraja tulee yleensä alan työehtosopimuksesta, ulkomaalaisella työntekijällä on samat oikeudet työssä, ja työntekijän oleskelulupa edellyttää vuonna 2026 vähintään 1 600 euron bruttopalkkaa kuukaudessa. Lisäksi joulun aukiolopoikkeukset ja hätänumerot.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Viikkokatsaus — 14.–20. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa: viikkokatsaus 14.–20.12.2026</h3>
-<p>Päivämäärien viikko: hyväksytyt opiskelijasäännöt ja perheen vuoden odotus 5.4.2027 alkaen, kielitaitovaatimus 4.10.2027 alkaen, Migrin varoitus kansalaisuusjonosta ja kansalaisuuskokeeseen valmistautuminen, Helsingin keskustelu lapsen suomen oppimäärän päättäjästä, työttömyys- ja työväitteiden tarkistus, järjestöavustukset edelleen ehdotuksena sekä joulun aukiolopoikkeukset. Sunnuntai ei tuonut uutta lakia eikä Migrin tiedotetta.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 14, 20. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 14: Kuka päättää lapsen suomen oppimäärästä?</h3>
-<p>Lauantaina 19.12.2026 Helsingin pormestari Daniel Sazonov ehdotti, että opettajat ja koulut päättäisivät, opiskeleeko lapsi suomea äidinkielenä vai suomi toisena kielenä -oppimäärässä. Kyseessä on ehdotus, ei uusi laki — nyt opettajat arvioivat ja suosittelevat, huoltaja päättää. Ylen mukaan 38 koulussa yli puolet oppilaista opiskelee suomea toisena kielenä, ja kansallinen tavoite on selkeä polku S2-tuesta S1-oppimäärään. Lisäksi Migri-palvelutiskin joulusulku International House Helsingissä.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 13, 19. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 13: Mitä meistä sanotaan? Työttömyys ja työ</h3>
-<p>Perjantai 18.12.2026 oli virallisten maahanmuuttouutisten osalta hiljainen päivä ja kansainvälinen siirtolaisten päivä. Osiossa Mitä meistä sanotaan tarkistetaan laajasti levinnyt väite yli 300 000 työttömästä ja lisämaahanmuutosta: ulkomaan kansalaisia oli noin 14 prosenttia työttömistä työnhakijoista, työperusteiset hakemukset kasvoivat, ja oikeutettu kritiikki erotetaan yleistyksestä.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 12, 18. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 12: Opiskelijat, kielitaito ja perheen vuoden odotus</h3>
-<p>Maahanmuuttovirasto kertoi 17.12.2026 tutkija- ja opiskelijalain hyväksytyistä muutoksista, jotka tulevat voimaan vaiheittain vuonna 2027. 5.4.2027 alkaen opiskelijan perheenjäsenelle myönnetään oleskelulupa pääsääntöisesti vain, jos opiskelija on asunut Suomessa oleskeluluvalla vähintään vuoden; enimmäiskäsittelyaika on 9 kuukautta. 4.10.2027 alkaen opiskelijan on osoitettava riittävä kielitaito. Vaadittavien varojen määrä ei muutu.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 11, 17. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 11: Nopeampi jono, nopeampi kielteinen päätös?</h3>
-<p>Maahanmuuttovirasto ottaa vuoden 2027 alusta uusia kansalaisuushakemuksia käsittelyyn aiempaa nopeammin ja varoittaa jättämästä hakemusta ennen kaikkien edellytysten täyttymistä, koska kielteinen päätös voi tulla aiemmin eikä käsittelymaksua palauteta. Maahanmuuttovirasto julkaisi myös Maahanmuutosta-lehden toisen numeron oleskelulupien ja suojelun kahdesta järjestelmästä.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 10, 16. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 10: Uusi digitaalinen ovi, kenelle se aukeaa?</h3>
-<p>Tiistaina 15. joulukuuta 2026 ei tullut uutta maahanmuuttolakia eikä Maahanmuuttovirasto julkaissut uutta asiakastiedotetta, mutta Digi- ja väestötietovirasto julkaisi Suomi.fi-tunnistukseen integroitavan henkilöllisyyden linkityspalvelun: ulkomaisella tunnistusvälineellä kirjautuva voidaan yhdistää väestötietojärjestelmässä jo olevaan identiteettiin ja suomalaiseen henkilötunnukseen, alkuvaiheessa käytännössä vain ruotsalaisilla ja virolaisilla tunnistusvälineillä. Perjantai 18. joulukuuta on sekä arabian kielen päivä että kansainvälinen siirtolaisten päivä.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 9, 15. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa – Jakso 9: Valmistaudu rauhassa, päätös on vielä edessä</h3>
-<p>Kansalaisuuslain muutokset tulevat voimaan 1.1.2027, mutta kansalaistietovaatimus koskee vain 18–64-vuotiaita, jotka jättävät hakemuksen 1.3.2027 tai sen jälkeen; koe on suoritettava hyväksytysti ennen hakemusta, tai vaatimuksen voi täyttää Suomessa suomeksi tai ruotsiksi suoritetulla ylioppilas- tai korkeakoulututkinnolla. Virallinen itseopiskelumateriaali, ensimmäiset koepäivät ja ilmoittautumisohjeet julkaistaan vuodenvaihteen tienoilla. Suomen Pakolaisapu ja Pakolaisneuvonta on nimetty järjestöiksi, joita uhkaa avustusten täydellinen lopettaminen ministeri Wille Rydmanin ehdotuksessa — kyse on ehdotuksesta, ei lopullisesta päätöksestä; päätökset tehdään tammikuussa 2027.</p>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa.</p>
-<h2>Uusin jakso — Jakso 7, 13. joulukuuta 2026</h2>
-<h3>Maahanmuutto Suomessa: Mitä tapahtui eilen? Jakso 7</h3>
-<p>Lauantai ei tuonut uutta maahanmuuttolakia. Sen sijaan kolme tarinaa kysyi samaa kysymystä eri puolilta: kun maahanmuuttajaa vahingoitetaan, petetään tai vaiennetaan, suojeleeko järjestelmä häntä — ja kun järjestelmää itseään petetään, mitä luottamukselle tapahtuu?</p>
-<ul>
-<li>Yli 200 entistä thaimaalaista marjanpoimijaa osoitti mieltään Bangkokissa 8.–9. joulukuuta vaatien korvauksia ja maksamatta jääneitä palkkoja Suomessa ja Ruotsissa tehdystä työstä. Heidän ammattiliittonsa haluaa korvausrahaston sen sijaan, että odotettaisiin tuomioistuimia ja valituksia. Kesäkuussa 2026 Lapin käräjäoikeus tuomitsi Polarica-jutussa 78 ihmiskaupparikoksesta, noin 500 000 euron korvauksilla ja noin 400 000 euron oikeudenkäyntikuluilla — tuomiot ovat vielä valituskelpoisia. Suomen suurlähetystö ei voi puuttua riippumattomien tuomioistuinten työhön.</li>
-<li>Turun yliopistossa Yulia Dergacheva väitteli lauantaina väitöskirjasta, joka käsittelee työpaikkahäirintää, maahanmuuttajanaisia ja pohjoismaista sukupuolten välistä oikeudenmukaisuutta. Kun oleskelulupa on sidottu työpaikkaan, työntekijällä voi olla vain noin kolme kuukautta aikaa löytää uutta työtä — siksi häirinnästä usein vaietaan ja oikeus, hänen sanoin, katoaa.</li>
-<li>Rajavartiolaitoksen torstaina 10. joulukuuta paljastama YKI-kielitutkinnon petos puhutti edelleen lauantaina: sujuvasti kieltä puhuvien epäillään suorittaneen YKI-kokeita toisten puolesta väärennetyillä asiakirjoilla. Yli 100 ihmisen epäillään maksaneen kukin 5 000–6 000 euroa vuosina 2022–2026, yli 10 kansalaisuutta on voitu myöntää petoksella, ja epäiltyjä rikoksia on 147 ja epäiltyjä yli 70. Maahanmuuttovirasto arvioi vireillä olevia ja aiempia tapauksia; vireillä olevat hakemukset voidaan hylätä ja petoksella saadut kansalaisuudet tai pysyvät luvat voidaan menettää.</li>
-</ul>
-<p class="note">Suomeksi vain kirjoitettu teksti, ei äänijaksoa. Koko suomenkielinen teksti on podcast-tilassa.</p>
-</div>
-
-<h2>All episodes</h2>
-<ul>
-<li><strong>Episode 15 — 21 December 2026:</strong> What is said about us? Cheap labour or one set of rules? English audio 5:02, Arabic audio 5:31, Finnish text only.</li>
-<li><strong>Weekly summary — 14–20 December 2026:</strong> A week of dates: student rules, citizenship queue and test, S2/S1 debate, work fact-check. English audio 5:33, Arabic audio 7:45, Finnish text only.</li>
-<li><strong>Episode 14 — 20 December 2026:</strong> Who decides a child's Finnish curriculum? A proposal, not a law. English audio 4:47, Arabic audio 5:56, Finnish text only.</li>
-<li><strong>Episode 13 — 19 December 2026:</strong> What is said about us? Unemployment, work and a widely shared claim fact-checked. English audio 4:21, Arabic audio 5:12, Finnish text only.</li>
-<li><strong>Episode 12 — 18 December 2026:</strong> Students, language skills and a one-year family wait in the 2027 amendments. English audio 4:57, Arabic audio 5:42, Finnish text only.</li>
-<li><strong>Episode 11 — 17 December 2026:</strong> Faster citizenship queue, faster refusal risk; residence permits and protection as two systems. English audio 4:11, Arabic audio 7:14, Finnish text only.</li>
-<li><strong>Episode 10 — 16 December 2026:</strong> A new Suomi.fi identity linking service — who can actually use it? English audio 5:35, Arabic audio 6:18, Finnish text only.</li>
-<li><strong>Episode 9 — 15 December 2026:</strong> Prepare calmly for the citizenship test; grant proposal decision still ahead. English audio 4:34, Arabic audio 5:35, Finnish text only.</li>
-<li><strong>Episode 8 — 14 December 2026:</strong> A quiet Sunday, record removals and three dates ahead. English audio 5:38, Arabic audio 6:50, Finnish text only.</li>
-<li><strong>Weekly summary — 7–13 December 2026:</strong> The week in one episode. English audio 5:51, Arabic audio 7:22, Finnish text only.</li>
-<li><strong>Episode 7 — 13 December 2026:</strong> Thai berry pickers, a Turku dissertation and the YKI fraud case. English audio 4:39, Arabic audio 6:07, Finnish text only.</li>
-<li><strong>Episode 6 — 12 December 2026:</strong> Students' family members to wait one year from 5 April 2027. English audio 4:52, Arabic audio 6:12, Finnish text only.</li>
-<li><strong>Episode 5 — 11 December 2026:</strong> Rydman proposes cutting STEA grants for immigrant and refugee organisations. English audio 5:01, Arabic audio 6:31, Finnish text only.</li>
-<li><strong>Episode 4 — 10 December 2026:</strong> Migri crackdown on Enter Finland misuse. English audio 4:32, Arabic audio 5:42, Finnish text only.</li>
-<li><strong>Episode 3 — 9 December 2026:</strong> JHL report on Nordic immigration policy. English audio 4:38, Arabic audio 6:16, Finnish text only.</li>
-<li><strong>Episode 2 — 8 December 2026:</strong> Students and social assistance. English audio 4:27, Arabic audio 5:30, Finnish text only.</li>
-<li><strong>Episode 1 — 7 December 2026:</strong> What Happened Yesterday? English audio 4:28, Arabic audio 6:38, Finnish text only.</li>
-<li><strong>Episode 0 — Pilot:</strong> Pilot dialogue introducing Pax and Alex and the series: immigration news, politics, laws and daily life in Finland. Text and device voice in the Muse space. <a href="https://muse.ai/s/bwdkst-lhjr-fy-fnlnd-xdz6otxp9f5tv/YwvDxvndtzs62b4C-ClBRFkntlqaH9lSvgwVAyFWUg4">Open the podcast space</a></li>
-</ul>
-
-<h2>Episode log</h2>
-<p>Episode 15 — Published, 21 December 2026. Weekly summary — Published, 20 December 2026. Episode 14 — Published, 20 December 2026. Episode 13 — Published, 19 December 2026. Episode 12 — Published, 18 December 2026. Episode 11 — Published, 17 December 2026. Episode 10 — Published, 16 December 2026. Episode 9 — Published, 15 December 2026. Episode 8 — Published, 14 December 2026. Weekly summary — Published, 13 December 2026. Episode 7 — Published, 13 December 2026. Episode 6 — Published, 12 December 2026. Episode 5 — Published, 11 December 2026. Episode 4 — Published, 10 December 2026. Episode 3 — Published, 9 December 2026. Episode 2 — Published, 8 December 2026. Episode 1 — Published, 7 December 2026. Episode 0 — Pilot. Weekly summary — Sundays. Monthly summary — last day of the month.</p>
-<p>Website data: <a href="episodes.json">episodes.json</a> — the episode list used by this website.</p>
-
-<h2>RSS feeds</h2>
-<ul>
-<li>English: <a href="feed-en.xml">feed-en.xml</a></li>
-<li>Arabic: <a href="feed-ar.xml">feed-ar.xml</a></li>
-<li>Finnish (text only, no audio enclosure): <a href="feed-fi.xml">feed-fi.xml</a></li>
-</ul>
-<p>Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.</p>
-
-<h2>Rhythm</h2>
-<p>Daily episode about what happened yesterday. Weekly summary on Sundays. Monthly summary on the last day of the month.</p>
-
-<h2>Topics</h2>
-<p>Immigration and immigrants, politics in Finland, daily life, laws towards immigrants and changing laws, and what is new and widely discussed about immigrants.</p>
-
-<h2>Hosts</h2>
-<p>Pax and Alex.</p>
-
-<h2>Sources</h2>
-<p>Migri (Finnish Immigration Service), Parliament of Finland, Government of Finland, Ministry of the Interior, Yle.</p>
-
-<h2>Contact</h2>
-<p>Email: <a href="mailto:immigrants.in-finland@europe.com">immigrants.in-finland@europe.com</a><br>
-Links: <a href="https://linkbio.co/Immigrantsfi">linkbio.co/Immigrantsfi</a><br>
-Podcast space: <a href="https://muse.ai/s/bwdkst-lhjr-fy-fnlnd-xdz6otxp9f5tv/YwvDxvndtzs62b4C-ClBRFkntlqaH9lSvgwVAyFWUg4">Immigration in Finland Podcast space</a></p>
-
-<script>
-function setLang(l){
-  document.getElementById('en').style.display = l==='en' ? '' : 'none';
-  document.getElementById('ar').style.display = l==='ar' ? '' : 'none';
-  document.getElementById('fi').style.display = l==='fi' ? '' : 'none';
-  document.documentElement.lang = l;
-  document.documentElement.dir = l==='ar' ? 'rtl' : 'ltr';
-}
-</script>
+<section><h2 class="section" data-i18n="subscribeTitle">Subscribe</h2><p class="sub" data-i18n="subscribeSub">Follow the podcast with an RSS feed in your podcast app.</p>
+<div class="feed"><div class="grow"><h3 data-i18n="feedFiT">Finnish RSS feed (text only)</h3><p data-i18n="feedFiP">Finnish written text only — this feed has no audio enclosure.</p><p>https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-fi.xml</p></div><a class="btn" href="feed-fi.xml">RSS</a><button class="btn ghost" style="color:var(--navy);border-color:var(--navy)" data-copy="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-fi.xml" data-i18n="copy">Copy link</button></div>
+<div class="feed"><div class="grow"><h3 data-i18n="feedEnT">English RSS feed</h3><p data-i18n="feedEnP">English audio episodes for your podcast app.</p><p>https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-en.xml</p></div><a class="btn" href="feed-en.xml">RSS</a><button class="btn ghost" style="color:var(--navy);border-color:var(--navy)" data-copy="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-en.xml" data-i18n="copy">Copy link</button></div>
+<div class="feed"><div class="grow"><h3 data-i18n="feedArT">Arabic RSS feed</h3><p data-i18n="feedArP">Arabic audio episodes for your podcast app.</p><p>https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-ar.xml</p></div><a class="btn" href="feed-ar.xml">RSS</a><button class="btn ghost" style="color:var(--navy);border-color:var(--navy)" data-copy="https://hmoda-syyrfnda.github.io/immigrants-podcast/feed-ar.xml" data-i18n="copy">Copy link</button></div>
+</section>
+</main>
+<footer><div class="foot-in"><strong>Immigration in Finland</strong>
+<span data-i18n="footNote">Arabic + English audio · Finnish written text only · Hosts: Pax &amp; Alex</span>
+<a href="feed-en.xml">RSS EN</a><a href="feed-ar.xml">RSS AR</a><a href="feed-fi.xml">RSS FI (text)</a>
+<a href="https://linktr.ee/hmoda.syyrfnda">linktr.ee/hmoda.syyrfnda</a></div></footer>
+<script src="app.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d56a0c254095437c9a9f243e78759090"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>

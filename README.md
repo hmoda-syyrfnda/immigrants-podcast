@@ -5,9 +5,35 @@ Website: https://hmoda-syyrfnda.github.io/immigrants-podcast/
 Daily dialogue about immigration in Finland: politics, changing laws and daily life.
 Arabic and English audio, Finnish written text only. Hosts: Pax and Alex.
 
-This repository is the podcast website. The website page is `index.html`.
-Its episode data is in `episodes.json`. New episodes are added there, in
-`index.html`, and in the RSS feeds below, newest first.
+This repository is the podcast website: a multi-page static site
+(redesigned 26 Dec 2026).
+
+## Pages
+
+- `index.html` — Home: latest episode first, recent episodes, subscribe links.
+- `episodes.html` — Episodes & recordings: all recordings newest first,
+  with search and a daily/weekly filter.
+- `about.html` — About: purpose, hosts Pax & Alex, rhythm, languages,
+  sources, and the quiet-day segment «ماذا يُقال عنّا؟».
+- `contact.html` — Contact & subscribe: RSS feeds and contact link.
+- `style.css` / `app.js` — shared design, language switcher
+  (English default, Arabic RTL, Finnish text) and episode rendering.
+
+## Adding a new episode (daily job)
+
+Episode lists on the home and episodes pages render in the browser from
+`episodes.json` (newest first), so no HTML editing is needed. For each new
+episode:
+
+1. Upload the MP3 files first (`episode-<n>-ar.mp3`, `episode-<n>-en.mp3`).
+2. Prepend the new episode at the top of `episodes` in `episodes.json`.
+3. Prepend it in `feed-ar.xml`, `feed-en.xml` and `feed-fi.xml`
+   (Finnish text only, never a fake audio enclosure).
+4. Prepend it to the episode list in this README.
+5. `index.html` / `episodes.html` contain static fallback cards for the
+   episodes known at redesign time; the browser replaces them with fresh
+   `episodes.json` data, so updating the fallback is optional.
+6. Preserve the Cloudflare Web Analytics beacon snippet in every page.
 
 ## Listen
 
@@ -116,5 +142,4 @@ Finland, Ministry of the Interior, Yle.
 
 ## Contact
 
-Email: immigrants.in-finland@europe.com
-Links: https://linkbio.co/Immigrantsfi
+Links: https://linktr.ee/hmoda.syyrfnda
