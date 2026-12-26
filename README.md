@@ -10,14 +10,20 @@ This repository is the podcast website: a multi-page static site
 
 ## Pages
 
-- `index.html` — Home: latest episode first, recent episodes, subscribe links.
+- `index.html` — Home: only the latest episode, how it works, subscribe.
+  Earlier recordings are not on the home page; they live on `episodes.html`.
 - `episodes.html` — Episodes & recordings: all recordings newest first,
   with search and a daily/weekly filter.
 - `about.html` — About: purpose, hosts Pax & Alex, rhythm, languages,
   sources, and the quiet-day segment «ماذا يُقال عنّا؟».
-- `contact.html` — Contact & subscribe: RSS feeds and contact link.
+- `contact.html` — Contact & subscribe: RSS feed, platform link
+  https://linkbio.co/Immigrantsfi and email immigrants.in-finland@europe.com.
 - `style.css` / `app.js` — shared design, language switcher
   (English default, Arabic RTL, Finnish text) and episode rendering.
+  Strict language separation: the selected language is the only language
+  shown — navigation, text, episode titles and audio players. English
+  shows only English audio, Arabic only Arabic audio (RTL), and Finnish
+  is written text only with no audio players.
 
 ## Adding a new episode (daily job)
 
@@ -142,4 +148,6 @@ Finland, Ministry of the Interior, Yle.
 
 ## Contact
 
-Links: https://linktr.ee/hmoda.syyrfnda
+Links: https://linkbio.co/Immigrantsfi
+
+Email: immigrants.in-finland@europe.com — contact
