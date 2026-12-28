@@ -56,6 +56,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 22 (28 Dec 2026): `episode-22-en.mp3` (English, 5:01, 4844900 bytes),
+  `episode-22-ar.mp3` (Arabic, 5:55, 5716580 bytes). Finnish version is written
+  text only.
 - Weekly summary (27 Dec 2026): `weekly-2026-12-27-en.mp3` (English, 5:55, 5704292 bytes),
   `weekly-2026-12-27-ar.mp3` (Arabic, 7:44, 7453412 bytes). Finnish version is written
   text only.
