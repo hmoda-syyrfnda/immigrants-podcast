@@ -56,6 +56,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 23 (29 Dec 2026): `episode-23-en.mp3` (English, 5:35, 5393252 bytes),
+  `episode-23-ar.mp3` (Arabic, 6:19, 6092900 bytes). Finnish version is written
+  text only.
 - Episode 22 (28 Dec 2026): `episode-22-en.mp3` (English, 5:01, 4844900 bytes),
   `episode-22-ar.mp3` (Arabic, 5:55, 5716580 bytes). Finnish version is written
   text only.
