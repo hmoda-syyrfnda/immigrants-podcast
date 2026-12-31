@@ -56,6 +56,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 25 (31 Dec 2026): `episode-25-en.mp3` (English, 5:01, 4847588 bytes),
+  `episode-25-ar.mp3` (Arabic, 6:07, 5903588 bytes). Finnish version is written
+  text only.
 - Episode 24 (30 Dec 2026): `episode-24-en.mp3` (English, 5:43, 5515748 bytes),
   `episode-24-ar.mp3` (Arabic, 6:56, 6681572 bytes). Finnish version is written
   text only.
