@@ -56,6 +56,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Monthly summary, December 2026 (31 Dec 2026): `monthly-2026-12-31-en.mp3`
+  (English, 8:12, 7897700 bytes), `monthly-2026-12-31-ar.mp3` (Arabic, 9:34,
+  9215972 bytes). Finnish version is written text only.
 - Episode 25 (31 Dec 2026): `episode-25-en.mp3` (English, 5:01, 4847588 bytes),
   `episode-25-ar.mp3` (Arabic, 6:07, 5903588 bytes). Finnish version is written
   text only.

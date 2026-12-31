@@ -30,7 +30,7 @@ const I18N = {
     searchPh: "Search episodes… (title, number, date)",
     filterAll: "All recordings", filterDaily: "Daily episodes", filterWeekly: "Weekly summaries",
     showing: "recordings shown", noResults: "No recordings match your search.",
-    daily: "Daily episode", weekly: "Weekly summary", pilot: "Pilot",
+    daily: "Daily episode", weekly: "Weekly summary", monthly: "Monthly summary", pilot: "Pilot",
     listen: "🎧 Listen", download: "Download MP3",
     fiNote: "Written text only.", searchLabel: "Search episodes", filterLabel: "Filter recordings",
     aboutTitle: "About the podcast",
@@ -78,7 +78,7 @@ const I18N = {
     searchPh: "ابحث في الحلقات… (العنوان، الرقم، التاريخ)",
     filterAll: "كل التسجيلات", filterDaily: "الحلقات اليومية", filterWeekly: "الملخصات الأسبوعية",
     showing: "تسجيلاً معروضاً", noResults: "لا تسجيلات تطابق بحثك.",
-    daily: "حلقة يومية", weekly: "ملخص أسبوعي", pilot: "تجريبية",
+    daily: "حلقة يومية", weekly: "ملخص أسبوعي", monthly: "ملخص شهري", pilot: "تجريبية",
     listen: "🎧 استمع", download: "تنزيل MP3",
     fiNote: "نص مكتوب فقط.", searchLabel: "ابحث في الحلقات", filterLabel: "صفِّ التسجيلات",
     aboutTitle: "من نحن",
@@ -126,7 +126,7 @@ const I18N = {
     searchPh: "Hae jaksoja… (otsikko, numero, päivämäärä)",
     filterAll: "Kaikki tallenteet", filterDaily: "Päivittäiset jaksot", filterWeekly: "Viikkokatsaukset",
     showing: "tallennetta näkyvissä", noResults: "Hakua vastaavia tallenteita ei löytynyt.",
-    daily: "Päivittäinen jakso", weekly: "Viikkokatsaus", pilot: "Pilotti",
+    daily: "Päivittäinen jakso", weekly: "Viikkokatsaus", monthly: "Kuukausikatsaus", pilot: "Pilotti",
     listen: "🎧 Kuuntele", download: "Lataa MP3",
     fiNote: "Vain kirjoitettu teksti, ei suomenkielistä ääntä.", searchLabel: "Hae jaksoja", filterLabel: "Suodata tallenteet",
     aboutTitle: "Tietoa podcastista",
@@ -160,7 +160,8 @@ let EPISODES = null;
 const t = k => (I18N[LANG] && I18N[LANG][k]) || I18N.en[k] || k;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dur = s => s ? Math.floor(s/60) + ":" + String(s%60).padStart(2,"0") : "";
-const kindOf = e => e.kind === "weekly" || String(e.number).startsWith("weekly") ? "weekly"
+const kindOf = e => e.kind === "monthly" || String(e.number).startsWith("monthly") ? "monthly"
+  : e.kind === "weekly" || String(e.number).startsWith("weekly") ? "weekly"
   : (e.status === "pilot" ? "pilot" : "daily");
 
 function card(e) {
@@ -175,7 +176,7 @@ function card(e) {
     : "";
   const note = LANG === "fi" ? `<p class="finote">${esc(t("fiNote"))}</p>` : "";
   return `<article class="card episode" data-kind="${kind}">
-    <div class="meta"><span class="badge${kind === "weekly" ? " weekly" : ""}">${esc(t(kind))}</span>` +
+    <div class="meta"><span class="badge${kind === "weekly" || kind === "monthly" ? " weekly" : ""}">${esc(t(kind))}</span>` +
     (e.date ? `<time datetime="${esc(e.date)}">${esc(e.date)}</time>` : "") + `</div>
     <h3>${esc(title)}</h3>${player}${note}</article>`;
 }
