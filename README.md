@@ -56,6 +56,9 @@ Submit these feeds to podcast platforms such as Apple Podcasts and Spotify.
 
 ## Episodes
 
+- Episode 27 (2 Jan 2027): `episode-27-en.mp3` (English, 4:29, 4327268 bytes),
+  `episode-27-ar.mp3` (Arabic, 6:07, 5896292 bytes). Finnish version is written
+  text only.
 - Episode 26 (1 Jan 2027): `episode-26-en.mp3` (English, 4:49, 4658660 bytes),
   `episode-26-ar.mp3` (Arabic, 5:16, 5091812 bytes). Finnish version is written
   text only.
